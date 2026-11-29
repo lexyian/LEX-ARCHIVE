@@ -905,6 +905,131 @@ img {
   line-height: 1.4;
 }
 
+/* HireLens live-site preview card */
+.hirelens-preview {
+  display: grid;
+  place-items: center;
+  padding: 8%;
+}
+
+.hirelens-live-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: min(88%, 620px);
+  min-height: 360px;
+  padding: clamp(22px, 4vw, 42px);
+  border: 1px solid #10233f;
+  background: #fff;
+  color: #10233f;
+  text-decoration: none;
+  box-shadow: 18px 18px 0 var(--blue);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.hirelens-live-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 22px 22px 0 var(--blue);
+}
+
+.hirelens-live-top,
+.hirelens-live-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+}
+
+.hirelens-live-logo {
+  font-family: var(--sans, Arial, sans-serif);
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.hirelens-live-logo b {
+  color: var(--blue);
+}
+
+.hirelens-live-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #315b45;
+}
+
+.hirelens-live-status i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38a169;
+  box-shadow: 0 0 0 4px rgba(56, 161, 105, 0.12);
+}
+
+.hirelens-live-content {
+  max-width: 440px;
+  margin: 42px 0;
+}
+
+.hirelens-live-kicker {
+  color: var(--blue);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+}
+
+.hirelens-live-content strong {
+  display: block;
+  margin: 14px 0;
+  font-size: clamp(1.8rem, 3.6vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+
+.hirelens-live-content p {
+  max-width: 340px;
+  color: #5b6580;
+  font-size: 0.9rem;
+}
+
+.hirelens-live-bottom {
+  padding-top: 16px;
+  border-top: 1px solid #d9dde6;
+  color: #5b6580;
+}
+
+.hirelens-live-cta {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.hirelens-live-card:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 6px;
+}
+
+@media (max-width: 520px) {
+  .hirelens-live-card {
+    width: 88%;
+    min-height: 300px;
+    padding: 20px;
+  }
+
+  .hirelens-live-top,
+  .hirelens-live-bottom {
+    font-size: 0.52rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hirelens-live-card {
+    transition: none;
+  }
+}
+
 /* AURA//GEN planned-project concept preview */
 .aura-preview {
   position: relative;
