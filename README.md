@@ -81,20 +81,24 @@ A cinema-themed web application with a dynamic movie catalogue and movie-managem
 
 **Interview practice platform**  
 **Role:** Designer + Developer  
-**Status:** In development
+**Status:** Core features complete · Deployed
 
-An interview-practice application for students, fresh graduates, and job seekers. The project is being developed around realistic question flows, spoken or typed answers, timers, and session review.
+An interview-practice platform for students, fresh graduates, and job seekers. HireLens helps users prepare through configurable interview sessions, realistic question flows, spoken or typed answers, and post-session review.
 
-**Planned and developing features**
-- Job role, interview type, and difficulty selection
-- Adjustable question count
-- One-question-at-a-time interview flow
-- Typed answers and browser speech recognition
-- Answer timers, word counts, and session progress
-- Completed-answer review
+**Highlights**
+- Configure sessions by job role, interview type, difficulty, and question count
+- Practice behavioral, HR, and technical interview questions
+- Submit answers by typing or browser speech recognition
+- Track question progress and session timing
+- Review answers and session results after completing an interview
+- Store session data locally in the browser with Local Storage
 
-**Built with:** HTML, CSS, JavaScript, Web Speech API, Vercel  
-AI feedback, authentication, and saved interview history are planned for later stages.
+**Built with:** HTML, CSS, JavaScript, Web Speech API, Local Storage, Vercel
+
+AI evaluation and account-based cloud history are not currently implemented.
+
+- [Open HireLens](https://hirelens-chi-eight.vercel.app/)
+- [Source code](https://github.com/lexyian/hirelens)
 
 ### FILE 004 — AURA//GEN
 
