@@ -79,23 +79,25 @@ A cinema-themed web application with a dynamic movie catalogue and movie-managem
 
 ### FILE 003 — HireLens
 
-**Interview practice platform**  
+**Browser-based interview practice application**  
 **Role:** Designer + Developer  
 **Status:** Core features complete · Deployed
 
-An interview-practice platform for students, fresh graduates, and job seekers. HireLens helps users prepare through configurable interview sessions, realistic question flows, spoken or typed answers, and post-session review.
+HireLens is an interview practice application for students, fresh graduates, and job seekers. Users can choose from a range of job positions or enter a custom role, configure an interview session, answer by voice or text, and review their responses after completing the session.
 
 **Highlights**
-- Configure sessions by job role, interview type, difficulty, and question count
-- Practice behavioral, HR, and technical interview questions
-- Submit answers by typing or browser speech recognition
-- Track question progress and session timing
-- Review answers and session results after completing an interview
-- Store session data locally in the browser with Local Storage
+- Choose from 18 job positions or enter a custom job title
+- Configure the interview type, difficulty, and number of questions
+- Practice behavioral, general HR, mixed, and role-related technical questions
+- Use browser speech recognition for spoken answers, with a typing alternative
+- Follow question progress and session duration while practicing
+- Review and edit submitted answers after the session
+- See answer completion, total word count, filler-word counts, and rule-based improvement suggestions
+- Save session data locally in the browser with Local Storage
 
-**Built with:** HTML, CSS, JavaScript, Web Speech API, Local Storage, Vercel
+**Built with:** HTML5, CSS3, Vanilla JavaScript, Web Speech API, Local Storage, Vercel
 
-AI evaluation and account-based cloud history are not currently implemented.
+Speech recognition depends on browser support and microphone permission. Results use simple counts and rules, not AI evaluation. HireLens does not currently include user accounts or cloud synchronization.
 
 - [Open HireLens](https://hirelens-chi-eight.vercel.app/)
 - [Source code](https://github.com/lexyian/hirelens)
