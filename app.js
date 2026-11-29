@@ -56,18 +56,22 @@ const projects = {
     role: "Designer + Developer",
     year: "2026",
     stack: "HTML · CSS · JavaScript · Web Speech API · Vercel",
-    status: "Stage 1 in build",
+    status: "Core features complete · Deployed",
     preview: "",
     fallback: "HL / 003",
-    description: "HireLens is an interview-practice product built around realistic question flows, spoken or typed answers, timers, session review, and a later secure AI feedback layer.",
+    description: "HireLens is an interview-practice platform for students, fresh graduates, and job seekers. It supports configurable interview sessions, behavioral, HR, and technical question flows, spoken or typed answers, progress tracking, and post-session answer review. Interview history is stored locally in the browser; AI evaluation and account-based syncing are not currently implemented.",
     contribution: [
-      "Designed the product direction and responsive interview flow.",
-      "Built role, interview type, difficulty, and question-count setup.",
-      "Implemented typed answers, timers, word counts, and progress tracking.",
-      "Added browser speech recognition with typed fallback.",
-      "Structured the project so AI and saved sessions can be added later."
+      "Designed and developed the HireLens interface and interview workflow.",
+      "Built session setup for job role, interview type, difficulty, and question count.",
+      "Implemented behavioral, HR, and technical interview question flows.",
+      "Added typed answers and browser speech recognition for spoken responses.",
+      "Built question progress, session timing, and results with answer review.",
+      "Used Local Storage for browser-based session data."
     ],
-    links: []
+    links: [
+      { label: "Open live HireLens ↗", url: "https://hirelens-chi-eight.vercel.app/" },
+      { label: "GitHub repository ↗", url: "https://github.com/lexyian/hirelens" }
+    ]
   },
 
   auragen: {
